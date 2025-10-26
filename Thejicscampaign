@@ -1,0 +1,199 @@
+<!--
+The JICS Campaign - Static homepage
+Author: G. B. Owusu
+Instructions:
+1. This is a single-file static HTML site. Save as `index.html`.
+2. Replace file paths for book PDFs in the BOOKS section (./downloads/*.pdf).
+3. To enable Prayer Request form: sign up at https://formspree.io/ and replace FORM_ACTION_URL in the form element.
+4. To enable Newsletter: replace NEWSLETTER_FORM_ACTION with your mailing provider form action.
+5. To publish: upload index.html and any book PDF files to your web host or to GitHub Pages.
+6. If you want a WordPress version later, I can generate PHP templates from this.
+
+Colours: Royal Blue (#0b3d91), Gold (#d4af37), White (#ffffff)
+Font: System sans-serif fallback
+--><!doctype html>
+
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The JICS Campaign — By G. B. Owusu</title>
+  <meta name="description" content="The JICS Campaign by G. B. Owusu — discipleship-focused Christian books, free downloads and prayer support.">
+  <style>
+    :root{
+      --royal:#0b3d91;
+      --gold:#d4af37;
+      --white:#fff;
+      --maxw:1100px;
+      --radius:14px;
+      --card-padding:18px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; margin:0;background:#f7f9fc;color:#111}
+    header{background:linear-gradient(180deg,var(--royal),#0e4aa7);color:var(--white);padding:36px 16px}
+    .container{max-width:var(--maxw);margin:0 auto}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo-svg{width:66px;height:66px}
+    h1{font-size:28px;margin:0}
+    .tagline{font-style:italic;color:rgba(255,255,255,0.95)}
+    .cta{margin-top:18px}
+    .btn{background:var(--gold);color:#041033;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    main{padding:28px 16px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start}
+    .card{background:var(--white);border-radius:var(--radius);padding:var(--card-padding);box-shadow:0 6px 20px rgba(11,61,145,0.06)}
+    .book-cover{width:100%;border-radius:8px;box-shadow:0 8px 24px rgba(11,61,145,0.06)}
+    .books-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
+    .book-card{display:flex;flex-direction:column;gap:8px}
+    .muted{color:#586069}
+    aside .scripture{background:linear-gradient(180deg,rgba(11,61,145,0.06),transparent);padding:12px;border-radius:10px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #dfe6f2;margin-top:8px}
+    footer{padding:24px 16px;background:#03122a;color:rgba(255,255,255,0.9)}
+    .footer-inner{max-width:var(--maxw);margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.logo-svg{width:54px;height:54px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <!-- SVG logo with cross -->
+        <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The JICS Campaign logo">
+          <rect width="100" height="100" rx="16" fill="var(--white)" />
+          <g transform="translate(50,50)">
+            <circle r="36" fill="var(--royal)" />
+            <g transform="translate(-6,-6)" fill="var(--gold)">
+              <rect x="-6" y="-20" width="12" height="40" rx="2"></rect>
+              <rect x="-20" y="-6" width="40" height="12" rx="2"></rect>
+            </g>
+          </g>
+        </svg>
+        <div>
+          <h1>THE JICS CAMPAIGN</h1>
+          <div class="tagline">Proclaiming Jesus. Inspiring Change. — By G. B. Owusu</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#books">Get Free Books</a>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <section class="grid">
+      <div>
+        <div class="card">
+          <h2 style="margin-top:0">Featured: Walking with Jesus Daily</h2>
+          <p class="muted">A discipleship devotional designed to help believers walk with Christ through practical daily reflections, Scripture, and short prayers.</p>
+          <div style="display:flex;gap:12px;align-items:center;margin-top:14px">
+            <img class="book-cover" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='300'><rect width='220' height='300' fill='%230b3d91'/><text x='50%' y='50%' font-size='20' font-family='Arial' fill='%23fff' text-anchor='middle'>Walking with Jesus\nDaily</text></svg>" alt="Walking with Jesus Daily cover">
+            <div style="flex:1">
+              <p><strong>Author:</strong> G. B. Owusu</p>
+              <p><strong>Format:</strong> Free PDF (download below)</p>
+              <p><a class="btn" href="/downloads/walking-with-jesus-daily.pdf" download>⬇️ Free Download</a></p>
+            </div>
+          </div><hr style="margin:18px 0">
+
+      <h3>About this devotional</h3>
+      <p>Short daily readings, Scripture to meditate on, and practical actions to help you live out your faith. Perfect for small groups, new believers, or daily quiet time.</p>
+    </div>
+
+    <section id="books" style="margin-top:18px">
+      <h3>Books</h3>
+      <div class="books-grid">
+        <div class="card book-card">
+          <strong>Walking with Jesus Daily</strong>
+          <div class="muted">Devotional — Free PDF</div>
+          <p class="muted">A gentle companion for daily discipleship.</p>
+          <a class="btn" href="/downloads/walking-with-jesus-daily.pdf" download>Download</a>
+        </div>
+
+        <div class="card book-card">
+          <strong>Faith that Moves Mountains</strong>
+          <div class="muted">Coming Soon</div>
+          <p class="muted">Practical steps to living a faith-filled life.</p>
+          <a class="btn" href="#" style="opacity:0.9">Notify me</a>
+        </div>
+
+        <div class="card book-card">
+          <strong>The Power of Prayer</strong>
+          <div class="muted">Coming Soon</div>
+          <p class="muted">Guidance for prayer and communion with God.</p>
+          <a class="btn" href="#" style="opacity:0.9">Notify me</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <aside>
+    <div class="card">
+      <div class="scripture">
+        <h4 style="margin:0">Scripture of the Week (NIV)</h4>
+        <p style="margin-top:8px;font-weight:600">“Whoever claims to live in Him must walk as Jesus did.” — 1 John 2:6</p>
+      </div>
+
+      <hr style="margin:14px 0">
+
+      <h4>Prayer Request</h4>
+      <p class="muted">Send your prayer request below. Our team will pray for you and, if you choose, send an encouraging response.</p>
+
+      <!-- Replace FORM_ACTION_URL with your Formspree or form provider URL -->
+      <form action="FORM_ACTION_URL" method="POST">
+        <label>Name (optional)</label>
+        <input type="text" name="name" placeholder="Your name">
+        <label>Email (optional)</label>
+        <input type="email" name="email" placeholder="you@example.com">
+        <label>Prayer Request</label>
+        <textarea name="message" rows="5" placeholder="Write your request here"></textarea>
+        <label>Can we share your testimony if answered?</label>
+        <select name="share">
+          <option value="no">No</option>
+          <option value="yes">Yes</option>
+        </select>
+        <div style="margin-top:10px">
+          <button type="submit" class="btn">Send Prayer Request</button>
+        </div>
+      </form>
+
+      <hr style="margin:14px 0">
+
+      <h4>About The JICS Campaign</h4>
+      <p class="muted">A discipleship ministry by G. B. Owusu committed to helping Christians grow through short, practical, Scripture-centred books and teachings.</p>
+
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h4>Newsletter</h4>
+      <p class="muted">Receive new books and teachings by email.</p>
+      <!-- Replace NEWSLETTER_FORM_ACTION with your mailing provider action -->
+      <form action="NEWSLETTER_FORM_ACTION" method="POST">
+        <input name="email" type="email" placeholder="Your email" required>
+        <div style="margin-top:8px"><button class="btn" type="submit">Join</button></div>
+      </form>
+    </div>
+
+  </aside>
+</section>
+
+<section style="margin-top:28px" class="card">
+  <h3>Messages</h3>
+  <p class="muted">Short discipleship messages to strengthen your faith, renew your mind, and help you live for Christ daily.</p>
+  <ul>
+    <li><strong>Walk in Love</strong> — Short reflection on living like Jesus.</li>
+    <li><strong>Practical Prayer</strong> — How to structure your daily prayer life.</li>
+    <li><strong>Reading Scripture</strong> — Simple habits to make Scripture part of your day.</li>
+  </ul>
+</section>
+
+  </main>  <footer>
+    <div class="footer-inner">
+      <div>© <strong>The JICS Campaign</strong> — By G. B. Owusu</div>
+      <div style="text-align:right">Contact: <a href="mailto:hello@thejicscampaign.com" style="color:var(--gold);text-decoration:none">hello@thejicscampaign.com</a></div>
+    </div>
+  </footer>  <!-- Minimal script: replace placeholders for demonstration only -->  <script>
+    // Simple client-side helpers
+    (function(){
+      // If user clicks 'Notify me', show a friendly alert (demo)
+      document.querySelectorAll('a[href="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();alert('Thank you — we will notify you when this book is available.');});});
+    })();
+  </script></body>
+</html>
